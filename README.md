@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/kishore2818/Leetcode-code/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/kishore2818/Leetcode-code/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/kishore2818/Leetcode-code/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/kishore2818/Leetcode-code/tree/master/0264-ugly-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/kishore2818/Leetcode-code/tree/master/0371-sum-of-two-integers) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/kishore2818/Leetcode-code/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kishore2818/Leetcode-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/kishore2818/Leetcode-code/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/kishore2818/Leetcode-code/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/kishore2818/Leetcode-code/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/kishore2818/Leetcode-code/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/kishore2818/Leetcode-code/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/kishore2818/Leetcode-code/tree/master/0409-longest-palindrome) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/kishore2818/Leetcode-code/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -637,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kishore2818/Leetcode-code/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/kishore2818/Leetcode-code/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/kishore2818/Leetcode-code/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/kishore2818/Leetcode-code/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/kishore2818/Leetcode-code/tree/master/0506-relative-ranks) |
@@ -695,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/kishore2818/Leetcode-code/tree/master/0055-jump-game) |
 | [0119-pascals-triangle-ii](https://github.com/kishore2818/Leetcode-code/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/kishore2818/Leetcode-code/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/kishore2818/Leetcode-code/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/kishore2818/Leetcode-code/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/kishore2818/Leetcode-code/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/kishore2818/Leetcode-code/tree/master/0435-non-overlapping-intervals) |
